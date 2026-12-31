@@ -1,0 +1,23 @@
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+Backend/venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local agent/editor data
+.agents/
+.claude/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+# Agent skill installation metadata
+Backend/skills-lock.json
