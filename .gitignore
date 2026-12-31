@@ -21,3 +21,7 @@ Backend/venv/
 Thumbs.db
 # Agent skill installation metadata
 Backend/skills-lock.json
+
+# Node build artifacts
+node_modules/
+dist/
