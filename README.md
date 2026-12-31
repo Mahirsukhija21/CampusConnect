@@ -38,9 +38,9 @@ These routes are intentionally public and CORS accepts any origin. The `user_id`
 ## Deploy on Render
 
 1. Push this repository to GitHub.
-2. In Render, create a Blueprint from the repository root, where `render.yaml` is located.
+2. In Render, create or update a Blueprint from the repository root, where `render.yaml` is located. It defines the Flask API and the React static site (`campusconnect-web`).
 3. Set `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` when prompted, or add them in the service environment settings.
-4. Deploy. Render builds from `Backend/requirements.txt` and starts `gunicorn app:app` from `Backend/`.
+4. Deploy. Render builds the API from `Backend/requirements.txt` and the frontend from `frontend/`; the Blueprint points the frontend at `https://campusconnect-r6pe.onrender.com`.
 
 The Supabase publishable key is intended for client access. Supabase table permissions and Row Level Security still apply: configure policies for the `anon` role to permit the operations this public API needs. Avoid using a service-role key in this public service because it bypasses those protections.
 
